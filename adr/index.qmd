@@ -1,0 +1,9 @@
+---
+title: "Decision records"
+---
+
+Each record says what was decided, why, and what follows from it. This list is made from the records each time the site is built.
+
+{{< include /_generated/adr-index.md >}}
+
+"Accepted" means that the project owner has agreed. To change a decision, a new record replaces the old one: see [how to contribute](https://github.com/kitmacleod/river-observations/blob/main/CONTRIBUTING.md).

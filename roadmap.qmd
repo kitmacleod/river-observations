@@ -1,0 +1,17 @@
+---
+title: "Stages"
+---
+
+The work is in five stages. Each has to show something useful before the next one starts.
+
+| Stage | What is built | Go on if |
+| --- | --- | --- |
+| 1. Compare | Import the Chess flow data, match it with the gauge and a model, and report back to the group | The comparison shows something the gauge alone does not |
+| 2. Show | The Chess river page, tried with volunteers | People can say correctly what the chart does and does not show |
+| 3. Ask | The explanation form, replies, and a printed version | Explanations help a hydrologist find at least one cause to test |
+| 4. Widen | A catchment with mainly water quality data | The same record and rules work without major changes |
+| 5. Guide | Suggestions on where and when to measure next | Volunteers find the suggestions useful |
+
+**Now:** before stage 1. The volunteers' flow data is not held here, and permission to use it has not been sought yet.
+
+The work stops after stage 1 if the volunteers' data adds nothing to the gauge, and doesn't start if permission is not given.

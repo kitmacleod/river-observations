@@ -1,0 +1,40 @@
+---
+title: "What people measure"
+---
+
+Most citizen science groups measure water quality. River flow models predict flow. So most observations can't be compared with a flow model directly, and the page has to say so.
+
+## What can be compared with what
+
+| What people record | Compare with a flow model? | Compare with official data |
+| --- | --- | --- |
+| Measured flow | **Directly:** daily flow at the same place on the same day, allowing for the range of each | National River Flow Archive or Environment Agency gauge, if no large inflow or loss lies between |
+| Water level | **Pattern only:** is it high or low for this site, rising or falling? | Environment Agency level station |
+| Flowing, still or dry | **Yes or no:** does the model have water when people saw a dry bed? | Gauge, for the same dates |
+| Phosphate, nitrate | **No.** Show flow beside it, as context | [Water quality archive](https://www.api.gov.uk/ea/water-quality/), in the same chemical form |
+| Temperature, conductivity, oxygen, turbidity | **No.** They may help explain a flow error, such as a share of treated sewage | Environment Agency samples or sensors |
+| Riverfly, habitat, sediment | **No.** Show the flows in the months before | Environment Agency surveys |
+| Photos and notes | **As explanation,** tied to a place and date | Not applicable |
+
+For water quality, a flow model is useful background. It can show whether a sample was taken at low or high flow. Multiplying a concentration by a modelled flow to get a load would carry the errors of both, so it is left out at first.
+
+## On the Chess
+
+The [2021 to 2025 citizen science report](https://chesssmarterwatercatchment.org/wp-content/uploads/sites/7/2025/05/Citizen-Science-Report_online_D_P-compressed.pdf) describes monthly flow measurements since the end of 2016, at 18 sites. Since 2023 volunteers have used hand-held acoustic meters, with training from the Environment Agency. They also run six water quality sensors, phosphate surveys, a sediment survey and monthly Riverfly counts.
+
+## Elsewhere
+
+[CaSTCo](https://castco.org/knowledge-base/overview-water-chemistry-monitoring/), a national project on citizen science for rivers, lists temperature, conductivity, dissolved solids, nutrients, dissolved oxygen, turbidity and pH as the common measurements.
+
+## Rules for a fair comparison
+
+Two values are compared only if they describe the same quantity, at the same place, on the same day. The full rules are in [decision 0008](adr/0008-compare-like-with-like.md).
+
+When two sources agree and one differs, that suggests where to look first:
+
+| What the comparison shows | Where to look first |
+| --- | --- |
+| Volunteers and gauge agree, model differs | The model: an input or a missing process |
+| Gauge and model agree, volunteers differ | The method, or something local at that site |
+| Volunteers and model agree, gauge differs | The gauge, or a change between the two places |
+| No gauge nearby, volunteers and model differ | Ask for an explanation and a repeat visit |

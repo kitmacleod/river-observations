@@ -1,0 +1,21 @@
+---
+title: "What a river page would look like"
+---
+
+Each river gets one web page. It shows the three sources together, says what the comparison can and can't tell you, and asks people why they differ.
+
+![Sketch of a river page. The values are made up.](images/river-page.svg){fig-alt="Sketch of a web page for one river. At the top is a chart of flow through a dry summer, with a line for the gauge, a higher line for the model and points with ranges for volunteer visits. Beside it is a map of the river with measuring sites. Below are a sentence saying what the chart can and cannot show, and a form asking why the sources differ."}
+
+## How each part would be built
+
+1. **Import.** A small Python program reads each group's file with its own mapping file. It keeps the original value and adds a standard one.
+2. **Official and model data.** The same program collects gauge data and model values for each site.
+3. **Match.** Plain, tested code applies the [comparison rules](measurements.qmd#rules-for-a-fair-comparison). It stores the result with the versions of the data and code used.
+4. **Show.** The program writes small files that the page reads. This costs almost nothing to run.
+5. **Ask.** Only the explanation form needs a server and a database, so it is built last.
+
+Anyone invited can use the page without an account for an AI service. A [river model assistant](adr/0002-one-page-for-each-river.md), which is a separate project, would link to it.
+
+## Permission comes first
+
+Nothing is imported until the group has agreed on permission, credit and how to withdraw. For each dataset the group chooses whether to show the exact site, a coarser area, or nothing outside the group. See [decision 0004](adr/0004-the-group-controls-its-data.md).

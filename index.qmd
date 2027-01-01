@@ -1,0 +1,31 @@
+---
+title: "River observations"
+description: "Comparing what people observe in rivers with river gauges and models, and recording why they differ."
+---
+
+Volunteers, river gauges and computer models often describe the same river differently. This project plans to put them side by side, compare them fairly, and ask the people who know the river why they differ.
+
+**It is at the design stage.** The decisions are made and the first test of models is done. No volunteer data has been imported, and there is no river page to use yet.
+
+![How the parts fit together](images/parts.svg){fig-alt="Volunteers' observations, official data and model values are turned into one common record. Plain code compares them by set rules. A page for each river shows the result and asks people why the sources differ. Their explanations are added to the record."}
+
+## Why start with the River Chess
+
+Volunteers on the River Chess, north-west of London, have [measured its flow since the end of 2016](https://chesssmarterwatercatchment.org/wp-content/uploads/sites/7/2025/05/Citizen-Science-Report_online_D_P-compressed.pdf). That is unusual: most groups measure water quality.
+
+The three models tested so far all put too much water in the river in dry weather. Two of them look good if you only read the overall score.
+
+{{< include _generated/chess.md >}}
+
+One possible reason comes from a [2024 geological report](https://chesssmarterwatercatchment.org/wp-content/uploads/sites/7/2024/11/Bailey-2024-Chess-losing-reach-report-Final-version.pdf). In 2023 the river lost about 0.22 m³/s on its way to Rickmansworth, possibly into the Chalk below. In summer 2006, HBV was too high by about the same amount. The years differ, so this is a lead to test and not proof.
+
+[How the models were tested](models.qmd)
+
+## Read next
+
+- [What people measure, and what it can be compared with](measurements.qmd)
+- [What a river page would look like](design.qmd)
+- [The stages, and what has to be true to go on](roadmap.qmd)
+- [The decisions, with the reasons](adr/index.qmd)
+
+Questions and suggestions are welcome as [issues on GitHub](https://github.com/kitmacleod/river-observations/issues).

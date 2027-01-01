@@ -1,0 +1,41 @@
+---
+title: "Model values where people measure"
+---
+
+People measure in many places along a river, but a model is usually fitted at one gauge. Getting reliable model values at the other places is the hardest part of this project.
+
+## First test, at one gauge
+
+{{< include _generated/chess.md >}}
+
+HBV and TOPMODEL come from the [UK hydrology model](https://github.com/kitmacleod/uk-hydrology-model). They were fitted to this gauge, using earlier years. Grid-to-Grid (G2G) is a national model on a 1 km grid, from the UK Centre for Ecology & Hydrology. It was **not** fitted to this gauge, so the comparison favours the other two. The G2G column uses the version with average abstractions and discharges.
+
+This is a small test at one gauge on an unusual river. It says nothing about how G2G does elsewhere.
+
+The [data](https://github.com/kitmacleod/river-observations/tree/main/data) are in the repository. The table is worked out from them each time this site is built.
+
+## Why the models may be wrong here
+
+The cause is not established. HBV and TOPMODEL leave out all three of these:
+
+- **Loss into the ground.** A [2024 geological report](https://chesssmarterwatercatchment.org/wp-content/uploads/sites/7/2024/11/Bailey-2024-Chess-losing-reach-report-Final-version.pdf) found that the river lost about 19 million litres a day (0.22 m³/s) between Valley Farm and Rickmansworth, from June to November 2023. The author thinks most of it sinks into the Chalk, but calls the geological interpretation "largely speculative". In summer 2006 HBV was too high by about the same amount.
+- **Abstraction.** The loss is about twice the most that the nearby pumping station is licensed to take. In the upper Chess, public water supply abstraction has stopped, and the volunteers' surveys [captured the change in flow](https://www.thameswater.co.uk/media-library/5pwlzs30/river-chess-march-2025.pdf). Visits before and after could show how much it mattered there.
+- **Treated sewage,** which adds water.
+
+## Ways to get values at other sites
+
+| Option | What is known | Use |
+| --- | --- | --- |
+| **Spread the gauge's model along the river,** learning from volunteer visits how flow at each site relates to flow at the gauge | Not tested yet, as it needs the volunteers' data. It can allow for stretches that gain or lose water | First to try on the Chess |
+| **Scale by catchment area** | Simple, but assumes the river gains water all the way down. The Chess does not | The baseline that others must beat |
+| **HBV with settings learned from the landscape** ([0010](https://github.com/kitmacleod/uk-hydrology-model/blob/main/docs/adr/0010-learn-hbv-parameters-from-attributes.md), [0011](https://github.com/kitmacleod/uk-hydrology-model/blob/main/docs/adr/0011-bedrock-inputs-and-averaged-networks.md)) | Works for many rivers, but not for the Chess when its region is left out of the training | Other catchments, where tests support it |
+| **G2G** | [Open data](https://www.data.gov.uk/dataset/grid-to-grid-model-simulations-of-daily-anthropogenically-influenced-river-flows-for-1961-2021) every 1 km, 1961 to 2021 | A second opinion on the Chess |
+| **Add the missing processes:** abstraction, sewage returns and loss to the ground | Adding abstractions and discharges raised G2G's median low flow score across England [from 0.56 to between 0.60 and 0.62](https://nora.nerc.ac.uk/id/eprint/531704/1/N531704JA.pdf) | Later, guided by what local people report |
+
+The choice of model is open. The best model for the place is used, and it has to pass a test at the sites first: see [decision 0009](adr/0009-test-every-model-at-the-sites.md).
+
+Where no model passes, the page will say "no reliable model here". That is useful too, because it shows where observations matter most.
+
+## A limit on dates
+
+The UK hydrology model keeps January 2009 to September 2022 closed for a final test. Volunteer flow measurements began in December 2016, so many fall inside it. This project will use visits from October 2022 onwards and leave the test closed.

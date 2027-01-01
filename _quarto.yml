@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - measurements.qmd
+    - models.qmd
+    - design.qmd
+    - evidence.qmd
+    - roadmap.qmd
+    - changelog.qmd
+    - adr/index.qmd
+    - adr/*.md
+
+website:
+  title: "River observations"
+  site-url: https://kitmacleod.github.io/river-observations/
+  search: true
+  bread-crumbs: false
+  page-navigation: true
+  page-footer:
+    left: "A research project at design stage. Documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    right: "[Code on GitHub](https://github.com/kitmacleod/river-observations)"
+  sidebar:
+    contents:
+      - text: "Overview"
+        href: index.qmd
+      - measurements.qmd
+      - models.qmd
+      - design.qmd
+      - evidence.qmd
+      - roadmap.qmd
+      - text: "Decision records"
+        href: adr/index.qmd
+      - changelog.qmd
+
+lang: en-GB
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2

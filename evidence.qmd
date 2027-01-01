@@ -1,0 +1,17 @@
+---
+title: "Good practice"
+---
+
+The studies below agree on one thing: know how good each observation is before using it to judge a model. They come from a targeted search, not a full review.
+
+| Practice | Evidence |
+| --- | --- |
+| **Record the method and the range, not just a number** | In tests in Nepal, volunteers' average flow error was [28% with salt dilution, 63% with floats and 131% with the Bernoulli method](https://hess.copernicus.org/articles/23/1045/2019/). Most flood modelling studies [did not state the uncertainty](https://hess.copernicus.org/articles/22/1473/2018/) of citizen data |
+| **Put accuracy before regular timing** | In one modelling study, accuracy had [much more influence on results](https://hess.copernicus.org/articles/21/839/2017/) than irregular timing |
+| **Use simple classes where measuring is hard** | People agreed with an expert on a stream's state 56% of the time with six classes, and [88% with two](https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2024.1352697/full). Even two water level classes [can inform a model](https://hess.copernicus.org/articles/21/4895/2017/) |
+| **Don't expect guessed flows to calibrate a model** | Untrained people's flow estimates were [not informative](https://hess.copernicus.org/articles/22/5243/2018/) unless their errors were reduced |
+| **Know what monthly visits can show** | In a test on 50 US gauges, monthly readings gave minimum flow within 10% at [23 sites, and maximum flow at none](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5486826/). Use them for low flows, not floods |
+| **Judge a model against a range, and for a purpose** | In one test, [no model with an efficiency above 0.9](https://piahs.copernicus.org/articles/385/129/2024/) passed limits set for predicting flood peaks |
+| **Use local knowledge to find missing processes** | Residents identified a blocked culvert that [changed the input to a flood model](https://www.csiro.au/en/news/All/Articles/2025/July/People-power-how-scientists-built-an-accurate-catchment-wide-flood-model) |
+| **Weigh sources together, and report back** | CaSTCo recommends a [weight of evidence](https://castco.org/knowledge-base/guidance-weight-of-evidence/) approach. On the Chess, feedback on results was the [support volunteers asked for most often](https://nora.nerc.ac.uk/id/eprint/540712/1/N540712JA.pdf) |
+| **Suggest where to record next** | In a [simulation study](https://nora.nerc.ac.uk/id/eprint/537516/) of wildlife recording, every way of directing recorders improved the models. The biggest gain came when just 1% of effort followed the advice |

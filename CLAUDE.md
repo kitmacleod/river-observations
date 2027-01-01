@@ -1,0 +1,1 @@
+Before opening a pull request, follow CONTRIBUTING.md. This repository is public: never commit volunteers' personal details, data without written permission, or anything from private notes, messages or documents.
