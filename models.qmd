@@ -1,5 +1,6 @@
 ---
 title: "Model values where people measure"
+description: "How well HBV, TOPMODEL and Grid-to-Grid match measured flow on the River Chess, and how to get model values at volunteers' sites."
 ---
 
 People measure in many places along a river, but a model is usually fitted at one gauge. Getting reliable model values at the other places is the hardest part of this project.

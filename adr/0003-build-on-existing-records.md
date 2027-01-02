@@ -1,4 +1,7 @@
-# 0003. Build on the records citizen science already keeps
+---
+title: "0003. Build on the records citizen science already keeps"
+description: "Extend a common format based on the WQX water quality standard, and keep people's own words."
+---
 
 **Status:** Accepted, 1 January 2027
 

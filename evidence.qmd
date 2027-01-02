@@ -1,5 +1,6 @@
 ---
 title: "Good practice"
+description: "What published studies say about using citizen science observations with hydrological models."
 ---
 
 The studies below agree on one thing: know how good each observation is before using it to judge a model. They come from a targeted search, not a full review.

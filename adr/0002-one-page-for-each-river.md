@@ -1,4 +1,7 @@
-# 0002. One page for each river, linked from the river model assistant
+---
+title: "0002. One page for each river, linked from the river model assistant"
+description: "Each river gets an ordinary web page showing observations, gauge and model together."
+---
 
 **Status:** Accepted, 1 January 2027
 

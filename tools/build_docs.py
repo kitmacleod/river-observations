@@ -73,10 +73,10 @@ def adr_index(folder: Path) -> str:
     lines = ["| No. | Decision | Status |", "| --- | --- | --- |"]
     for n, path in enumerate(sorted(folder.glob("[0-9]*.md")), 1):
         text = path.read_text(encoding="utf-8")
-        title = re.search(r"^# (\d{4})\. (.+)$", text, re.M)
+        title = re.search(r'^title: "(\d{4})\. (.+)"$', text, re.M)
         status = re.search(r"^\*\*Status:\*\* (.+)$", text, re.M)
         if not title or title[1] != path.name[:4] or int(title[1]) != n:
-            raise SystemExit(f"{path.name}: the heading must be '# {n:04d}. Title', and numbers must not skip")
+            raise SystemExit(f"{path.name}: needs the line 'title: \"{n:04d}. Title\"', and numbers must not skip")
         if not status or not STATUS.match(status[1]):
             raise SystemExit(f"{path.name}: needs a '**Status:**' line: Proposed, Accepted or Superseded")
         # The path starts with / because the list is included in pages at different levels.
@@ -90,6 +90,9 @@ def main() -> None:
     with CHESS.open(encoding="utf-8") as f:
         scores = chess_scores(list(csv.DictReader(f)))
     (out / "chess.md").write_text(chess_table(scores), encoding="utf-8")
+    # Without its heading, because the page has its own.
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8").removeprefix("# Changelog\n")
+    (out / "changelog.md").write_text(changelog, encoding="utf-8")
     (out / "adr-index.md").write_text(adr_index(ROOT / "adr"), encoding="utf-8")
 
 

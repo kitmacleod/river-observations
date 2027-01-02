@@ -4,7 +4,7 @@ Comparing what people observe in rivers with river gauges and hydrological model
 
 **Documentation:** <https://kitmacleod.github.io/river-observations/>
 
-**Status:** design stage. The decisions are made and the first test of models is done. No observation data has been imported, and there is no web page for a river yet.
+**Status:** draft version 0.1, at the design stage. The decisions are made and the first test of models is done. No observation data has been imported, and there is no web page for a river yet.
 
 ## What is here
 

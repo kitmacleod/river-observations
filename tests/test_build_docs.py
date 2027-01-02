@@ -40,11 +40,11 @@ class Records(unittest.TestCase):
             return b.adr_index(Path(d))
 
     def test_index(self):
-        text = self.index(_0001="# 0001. First\n\n**Status:** Accepted, 1 January 2027\n")
+        text = self.index(_0001='title: "0001. First"\n\n**Status:** Accepted, 1 January 2027\n')
         self.assertIn("| [0001](/adr/0001-x.md) | First | Accepted |", text)
 
     def test_bad_records_stop_the_build(self):
-        for name, text in {"_0001": "# 0001. No status\n", "_0002": "# 0002. Skips\n\n**Status:** Accepted\n"}.items():
+        for name, text in {"_0001": 'title: "0001. No status"\n', "_0002": 'title: "0002. Skips"\n\n**Status:** Accepted\n'}.items():
             with self.assertRaises(SystemExit):
                 self.index(**{name: text})
 

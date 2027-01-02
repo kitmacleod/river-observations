@@ -1,4 +1,7 @@
-# 0010. Show where the next observation is worth most
+---
+title: "0010. Show where the next observation is worth most"
+description: "Suggest where and when a new observation would help most, with a simple score that people can understand."
+---
 
 **Status:** Accepted, 1 January 2027
 

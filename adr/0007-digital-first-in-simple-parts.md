@@ -1,4 +1,7 @@
-# 0007. Digital first, in simple parts
+---
+title: "0007. Digital first, in simple parts"
+description: "Build small digital parts that write files, and add a form and database only when they are needed."
+---
 
 **Status:** Accepted, 1 January 2027
 

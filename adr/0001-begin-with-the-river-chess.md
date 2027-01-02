@@ -1,4 +1,7 @@
-# 0001. Begin with the River Chess
+---
+title: "0001. Begin with the River Chess"
+description: "Why the River Chess is the first river: volunteers measure its flow, and models do badly there."
+---
 
 **Status:** Accepted, 1 January 2027
 
