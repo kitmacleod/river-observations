@@ -1,4 +1,7 @@
-# 0005. Use observations to diagnose the model, not to tune it
+---
+title: "0005. Use observations to diagnose the model, not to tune it"
+description: "Differences between observations and a model are used to find causes, not to adjust the model."
+---
 
 **Status:** Accepted, 1 January 2027
 

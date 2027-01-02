@@ -2,3 +2,9 @@
 @media (max-width: 600px) {
   main table { display: block; overflow-x: auto; }
 }
+
+/* The drawings have a white background. In dark mode, swap light and dark but keep the hues. */
+.quarto-dark main img[src$=".svg"] { filter: invert(0.87) hue-rotate(180deg); }
+
+/* Descriptions are for search engines and shared links. The page already says the same. */
+#title-block-header .description { display: none; }

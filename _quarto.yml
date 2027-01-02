@@ -14,12 +14,18 @@ project:
 
 website:
   title: "River observations"
+  description: "An open project to compare what volunteers observe in rivers with river gauges and hydrological models, starting with the River Chess."
+  image: images/social-card.png
+  image-alt: "River observations: comparing what people see with gauges and models"
+  open-graph:
+    locale: en_GB
+  twitter-card: true
   site-url: https://kitmacleod.github.io/river-observations/
   search: true
   bread-crumbs: false
   page-navigation: true
   page-footer:
-    left: "A research project at design stage. Documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    left: "Draft version 0.1. Documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies."
     right: "[Code on GitHub](https://github.com/kitmacleod/river-observations)"
   sidebar:
     contents:
@@ -37,7 +43,12 @@ website:
 lang: en-GB
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: darkly
+    respect-user-color-scheme: true
+    canonical-url: true
+    include-after-body: goatcounter.html
     css: styles.css
     toc: true
     toc-depth: 2

@@ -1,5 +1,6 @@
 ---
 title: "Stages"
+description: "The five stages of the River observations project, and what each has to show before the next one starts."
 ---
 
 The work is in five stages. Each has to show something useful before the next one starts.

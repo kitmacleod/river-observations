@@ -11,7 +11,7 @@ Questions and suggestions are welcome as [issues](https://github.com/kitmacleod/
 
 ## Decision records
 
-Copy the shape of an existing record. The status is Proposed, Accepted, or Superseded by a later record. "Accepted" means that the project owner made or confirmed the choice. Don't rewrite an accepted record. Write a new one that links back to it.
+Copy the shape of an existing record. Its `description` is the text that search engines show. The status is Proposed, Accepted, or Superseded by a later record. "Accepted" means that the project owner made or confirmed the choice. Don't rewrite an accepted record. Write a new one that links back to it.
 
 ## This repository is public
 

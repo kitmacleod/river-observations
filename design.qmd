@@ -1,5 +1,8 @@
 ---
 title: "What a river page would look like"
+description: "A sketch of a web page that shows volunteers' observations, a river gauge and a model together, and how each part would be built."
+image: images/social-card.png
+image-alt: "River observations: comparing what people see with gauges and models"
 ---
 
 Each river gets one web page. It shows the three sources together, says what the comparison can and can't tell you, and asks people why they differ.

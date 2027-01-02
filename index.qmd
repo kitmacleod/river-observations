@@ -1,11 +1,15 @@
 ---
 title: "River observations"
-description: "Comparing what people observe in rivers with river gauges and models, and recording why they differ."
+pagetitle: "Citizen science, river gauges and models"
+image: images/social-card.png
+image-alt: "River observations: comparing what people see with gauges and models"
+subtitle: "Comparing what people observe in rivers with river gauges and models, and recording why they differ."
+description: "An open project to compare what volunteers observe in rivers with river gauges and hydrological models, starting with the River Chess."
 ---
 
 Volunteers, river gauges and computer models often describe the same river differently. This project plans to put them side by side, compare them fairly, and ask the people who know the river why they differ.
 
-**It is at the design stage.** The decisions are made and the first test of models is done. No volunteer data has been imported, and there is no river page to use yet.
+**This is draft version 0.1, at the design stage.** The decisions are made and the first test of models is done. No volunteer data has been imported, and there is no river page to use yet.
 
 ![How the parts fit together](images/parts.svg){fig-alt="Volunteers' observations, official data and model values are turned into one common record. Plain code compares them by set rules. A page for each river shows the result and asks people why the sources differ. Their explanations are added to the record."}
 

@@ -1,4 +1,7 @@
-# 0006. Use AI to build the system, and inside it only where tested
+---
+title: "0006. Use AI to build the system, and inside it only where tested"
+description: "AI helps to design and write the software. The running system uses plain code unless a step needs judgement."
+---
 
 **Status:** Accepted, 1 January 2027
 

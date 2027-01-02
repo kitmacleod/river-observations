@@ -1,5 +1,6 @@
 ---
 title: "What people measure"
+description: "What citizen science groups measure in rivers, and what can fairly be compared with a river flow model, a gauge or official water quality data."
 ---
 
 Most citizen science groups measure water quality. River flow models predict flow. So most observations can't be compared with a flow model directly, and the page has to say so.

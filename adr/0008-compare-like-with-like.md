@@ -1,4 +1,7 @@
-# 0008. Compare only like with like
+---
+title: "0008. Compare only like with like"
+description: "Compare two values only if they describe the same quantity, at the same place, on the same day."
+---
 
 **Status:** Accepted, 1 January 2027
 

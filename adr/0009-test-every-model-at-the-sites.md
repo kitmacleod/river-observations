@@ -1,4 +1,7 @@
-# 0009. Test every model at the sites before showing it
+---
+title: "0009. Test every model at the sites before showing it"
+description: "Use the best or most appropriate model for each place, and show it only if it passes a test at the sites."
+---
 
 **Status:** Accepted, 1 January 2027. The choice of model may change, as the best or most appropriate one is used.
 

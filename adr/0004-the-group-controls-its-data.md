@@ -1,4 +1,7 @@
-# 0004. The group controls its data
+---
+title: "0004. The group controls its data"
+description: "Permission, credit and withdrawal are agreed before import, and the group chooses how exactly places are shown."
+---
 
 **Status:** Accepted, 1 January 2027
 

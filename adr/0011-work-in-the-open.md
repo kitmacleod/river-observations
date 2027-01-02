@@ -1,4 +1,7 @@
-# 0011. Work in the open, with documentation that builds itself
+---
+title: "0011. Work in the open, with documentation that builds itself"
+description: "A public repository with open licences, and documentation that is built and checked on every change."
+---
 
 **Status:** Accepted, 1 January 2027
 

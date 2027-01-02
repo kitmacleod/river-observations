@@ -1,5 +1,6 @@
 ---
 title: "Changelog"
+description: "What changed in each version of the River observations project."
 ---
 
-{{< include CHANGELOG.md >}}
+{{< include _generated/changelog.md >}}

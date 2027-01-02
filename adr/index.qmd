@@ -1,5 +1,6 @@
 ---
 title: "Decision records"
+description: "The decisions behind the River observations project, each with its reasons and consequences."
 ---
 
 Each record says what was decided, why, and what follows from it. This list is made from the records each time the site is built.
